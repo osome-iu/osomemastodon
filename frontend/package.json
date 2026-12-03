@@ -106,6 +106,9 @@
       "express": {
         "qs": ">=6.15.2"
       }
+    },
+    "js-beautify": {
+    "glob": "^14.0.6"
     }
   },
   "browserslist": [
